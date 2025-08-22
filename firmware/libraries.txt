@@ -1,0 +1,6 @@
+Project Libraries
+	Installed Libraries
+		OneWire
+		DallasTemperature
+		WiFi
+		HTTP Client

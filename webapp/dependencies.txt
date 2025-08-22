@@ -1,0 +1,20 @@
+The provided Flask code has the following dependencies:
+
+Python:
+ The code is written in Python
+Flask:
+ The web framework used to create the application.
+ Install it using:
+  pip install flask
+
+requests: The library used to make HTTP requests to the ThingSpeak 
+ Install it using:
+  pip install requests
+
+ThingSpeak API Access:
+ The code interacts with the ThingSpeak 
+  A CHANNEL_ID
+  A READ_API_KEY 
+
+HTML Template: 
+ you need an index.html file in a templates folder within the same directory as the script.
